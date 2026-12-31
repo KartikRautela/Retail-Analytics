@@ -15,6 +15,7 @@ Retail inventory analytics project built in Microsoft Excel and Power BI, coveri
 
 ## Files & Downloads
 - **Excel Workbook (`Retail-Analysis.xlsx`):** [Download for Desktop Excel](https://github.com/KartikRautela/Retail-Analytics/raw/main/Retail-Analysis.xlsx) — 5 tabs (`Raw_Data`, `Cleaned_Data`, `Executive_Summary`, `Sales_&_Returns`, `Operations_&_Supply`)
+- **Power BI Report (`DASHBOARD.pbix`):** [Download for Power BI Desktop](https://github.com/KartikRautela/Retail-Analytics/raw/main/DASHBOARD.pbix) ## Visuals
 
 ## Workbook Map (`Retail-Analysis.xlsx`)
 - `Raw_Data` — Unmodified source records
@@ -23,9 +24,7 @@ Retail inventory analytics project built in Microsoft Excel and Power BI, coveri
 - `Sales_&_Returns` — Revenue, return rates, and channel pivot views
 - `Operations_&_Supply` — Stock audits, lead-time risk, and fulfillment pivots
 
-- **Power BI Report (`DASHBOARD.pbix`):** [Download for Power BI Desktop](https://github.com/KartikRautela/Retail-Analytics/raw/main/DASHBOARD.pbix) ## Visuals
-
-### Power BI Dashboard
+Power BI Dashboard
 ![Power BI Dashboard](Dashboard.png.png)
 
 ### Excel Executive Summary
