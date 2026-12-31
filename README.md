@@ -35,3 +35,9 @@ Power BI Dashboard
 
 ### Operations & Supply Pivot Tables
 ![Operations and Supply Pivots](excel_operations_supply_pivots.png.png)
+
+
+
+## Usage & Rights
+© 2026 Kartik Rautela. All rights reserved. Shared for portfolio review and reference only; please do not copy, redistribute, or reuse without permission.
+
